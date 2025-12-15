@@ -35,7 +35,7 @@ jobs:
           # scan-target: '.' # Default is root
 
       - name: Upload CBOM Artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v6
         with:
           name: crypto-inventory
           path: cbom.json
